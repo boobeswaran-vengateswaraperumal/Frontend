@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-dotenv
+python-multipart
+pydantic
+PyMuPDF
+python-docx
+Pillow
+reportlab
+qrcode[pil]
+
